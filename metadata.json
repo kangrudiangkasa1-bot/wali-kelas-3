@@ -1,0 +1,7 @@
+{
+  "name": "Website Kelas 3 SD Negeri Angkasa I Kalijati",
+  "description": "Media informasi dan pembelajaran ramah anak untuk wali kelas, siswa, dan orang tua kelas 3 SD.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
